@@ -128,9 +128,12 @@ library(seqinr)
 
 setwd("~/SHyb_2025/Ref_gene_seqs/")
 
-# Setup comparison pairs (here is where SNV positions will be defined relative to the reference)
-index_pairs <- data.frame(ref = c("Sh", "Sh", "Sh", "Sh", "Sh","Sh"),
-                          query = c("Sb", "Sc", "Sg", "Si", "Sj", "Sm"))
+# Setup comparison pairs 
+# Here is where SNV positions will be defined relative to the reference.
+# Many parirwise comparisons are possible, only those listed will be included in analysis:
+
+index_pairs <- data.frame(ref = c("Sh", "Sh", "Sh", "Sh", "Sh", "Sh"),
+                          query = c("Sb", "Sc", "Sg", "Si", "Sm", "Sj"))
 
 # Import aligned sequences from FASTA
 Ref_18S_seqs <- read.alignment("~/SHyb_2025/Ref_gene_seqs/18S_muscle.fasta", 

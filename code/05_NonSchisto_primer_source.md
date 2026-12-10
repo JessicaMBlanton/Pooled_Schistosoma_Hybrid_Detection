@@ -106,7 +106,7 @@ for i in `cat ~/SHyb_2025/sample_IDS.txt` ; do
 	cutadapt -j 10 \
 	-b GCACCAGACTTGCCCTCCAATTGGTCC \
 	-b GCATTTATTAGAACAGAACCAAYCGGGCG \
-	--match-read-wildcards --error-rate 0.2 --overlap 18 \
+	--revcomp --match-read-wildcards --error-rate 0.2 --overlap 18 \
 	--report=minimal --action=none --fasta -o trimmed.fa --untrimmed-output noprim.fa \
 	~/SHyb_2025/trim_combo/combo_${i}_trim.fastq.gz | column -t 1>> cutadapt_${i}.log 
 	
@@ -125,7 +125,7 @@ for i in `cat ~/SHyb_2025/sample_IDS.txt` ; do
 	cutadapt -j 10 \
 	-b TCGTGCGTATTACACACACCATCGGTACAAACC \
 	-b GCATGCAAATCCGCCCCGTTATTGTTCCT \
-	--match-read-wildcards --error-rate 0.2 --overlap 18 \
+	--revcomp --match-read-wildcards --error-rate 0.2 --overlap 18 \
 	--report=minimal --action=none --fasta -o trimmed.fa --untrimmed-output noprim.fa \
 	~/SHyb_2025/trim_combo/combo_${i}_trim.fastq.gz | column -t 1>> cutadapt_${i}.log 
 	
@@ -144,7 +144,7 @@ for i in `cat ~/SHyb_2025/sample_IDS.txt` ; do
 	cutadapt -j 10 \
 	-b TTTTTTGGTCATCCTGAGGTGTAT \
 	-b TAAAGAAAGAACATAATGAAAATG \
-	--match-read-wildcards --error-rate 0.2 --overlap 15 \
+	--revcomp --match-read-wildcards --error-rate 0.2 --overlap 15 \
 	--report=minimal --action=none --fasta -o trimmed.fa --untrimmed-output noprim.fa \
 	~/SHyb_2025/trim_combo/combo_${i}_trim.fastq.gz | column -t 1>> cutadapt_${i}.log 
 	

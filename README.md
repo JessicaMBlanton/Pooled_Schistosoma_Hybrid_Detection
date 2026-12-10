@@ -2,7 +2,8 @@
 
 #### This repository contains workflows documenting programs and commands for:
 
-1. [Reference species-indicative SNVs](code/01_Determination_of_reference_variants.md)  
+1. (extraction of ITS from barrnap boundaries, COX1 from NCBI annotations)
+1. [Identification of reference species-indicative SNVs](code/01_Determination_of_reference_variants.md)  
 1. [Processing of sequence reads](code/02_Read_processing.md)
 1. [Variant calling with FreeBayes](code/03_Variant_calling.md)
 1. [Identification of off-target host amplification](code/04_Non_Schistosoma_read_mapping.md)

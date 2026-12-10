@@ -111,7 +111,7 @@ head mapped.txt | column -t
 		combo_008  18841              11600            6183
 		combo_009  35747              11408            1743
 
-Get single nucleotide statistics
+Get single nucleotide statistics (useful especially for assessing positions not called as variants)
 
 ```bash
 mkdir ~/SHyb_2025/basecounts
@@ -170,11 +170,18 @@ ls *vcf | wc -l
 
 ```
 Concatenate to one file for analysis and parse for import to R
+(This does not contain lines starting with #, as a vcf.)
 
 ```bash
 grep "#" ~/SHyb_2025/freebayes_vcf_01/combo_*_Sh.vcf  -v |
 cut -f2 -d"/" | sed 's/_Sh.vcf:/\t/g'| tr ";" "\t" \
 > ~/SHyb_2025/freebayes_all_SNVs.txt
+
+# count total variants in dataset
+wc -l freebayes_all_SNVs.txt
+
+   27139 freebayes_all_SNVs.txt
+   
 ```
 
 

@@ -11,8 +11,9 @@ Process raw data from Oxford Nanopore sequencing of datasets containing pooled 1
 
 - Libraries were prepared with Rapid Sequencing V14 kit SQK-RBK114.24 and sequenced on FLO-MN114 flow cells
 - Basecalled with dorado's "super sccurate" model `dna_r10.4.1_e8.2_400bps_sup@v5.0.0` via MinKNOW desktop GUI
-- Barcodes were assigned per sample, basecalling combined markers into one datafile during 
+- **Barcodes were assigned per sample, basecalling combined 18S, ITS, COX1 markers into one datafile** 
 - This workflow uses looping. Alternatively could easily switch GNU-parallel in case of larger datasets.
+
 
 ### **Steps**
 
@@ -27,7 +28,7 @@ Process raw data from Oxford Nanopore sequencing of datasets containing pooled 1
 
 ### **Inputs**
 
-Raw reads
+Raw reads- Available from SRA under project PRJNA1267183
 
 * `~/SHyb_2025/reads_combo_100425_SUP05/combo_*_raw.fastq.gz`
 
