@@ -9,7 +9,7 @@
 1. [Identification of off-target host amplification](code/04_Non_Schistosoma_read_mapping.md)
 1. [Estimate primer set contributions to off-target amplification](code/05_NonSchisto_primer_source.md)
 
-Static versions of these documents will be made available on publication
+Static versions of these documents will be made available [here](https://zenodo.org/records/25389004?preview=1&token=eyJhbGciOiJIUzUxMiIsImlhdCI6MTc5NzYwNzc5NCwiZXhwIjoxODMwMjk3NTk5fQ.eyJpZCI6IjMzMWNjODk3LWIzYjMtNDgxNS1iOTk0LTczNTUzNWUwYjZjMSIsImRhdGEiOnt9LCJyYW5kb20iOiJlOWEwNzk1NzIyYWJkYjQ5ZjhjNTlmZTk0YTUwMmVmZiJ9.W_Umcx7vcHMv_YiLmpoGiEmBZFS0m4gBEnWuSx3flfYApguui2MarOhCUh5WnW_Dw6dnxTHgCeeG0z-d1bAQYg) on publication.
 
 Raw nanopore sequence data is available from NCBI's SRA under project **PRJNA1267183**
 
