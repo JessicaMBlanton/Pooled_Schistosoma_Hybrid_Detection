@@ -1,4 +1,4 @@
-# Pooled_Schistosoma_Hybrid_Detection
+# Pooled Schistosoma Hybrid Detection
 
 #### This repository contains workflows documenting programs and commands for:
 
